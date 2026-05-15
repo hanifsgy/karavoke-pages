@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Karavoke</title>
+  <meta name="description" content="Karavoke Privacy Policy." />
+  <meta name="theme-color" content="#0b0f1a" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff6a3d'/%3E%3Cpath d='M32 14a8 8 0 0 0-8 8v10a8 8 0 0 0 16 0V22a8 8 0 0 0-8-8Zm-14 18a14 14 0 0 0 28 0M32 46v6M22 52h20' stroke='white' stroke-width='3.5' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="./index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">Karavoke</span>
+    </a>
+    <nav class="nav-links">
+      <a href="./index.html">Home</a>
+      <a href="./terms.html">Terms</a>
+      <a href="./privacy.html" class="active">Privacy</a>
+      <a href="https://github.com/hanifsgy/karavoke-pages" class="ghost" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="legal">
+    <h1>Privacy Policy</h1>
+    <p class="muted">Last updated: 15 May 2026</p>
+
+    <p>
+      Karavoke is built with privacy in mind. This policy explains what data the App
+      processes, where it goes, and what you control.
+    </p>
+
+    <h2>Short version</h2>
+    <ul>
+      <li>We do <strong>not</strong> have user accounts.</li>
+      <li>We do <strong>not</strong> sell or share personal data.</li>
+      <li>We do <strong>not</strong> upload microphone audio. Song identification happens on‑device via Apple's ShazamKit.</li>
+      <li>Lyric lookups are made by your device to the lyrics provider (LRCLib) over HTTPS.</li>
+      <li>Purchases are handled by Apple. We never see your payment details.</li>
+    </ul>
+
+    <h2>1. Data we process on your device</h2>
+    <p>
+      The following information stays on your device (in app storage or the iOS App
+      Group container) and is never sent to a server we operate:
+    </p>
+    <ul>
+      <li>Your identified‑song history (title, artist, artwork, ISRC if available).</li>
+      <li>Your preferences (active source, font size, accent colour, widget and Live Activity customisation, etc.).</li>
+      <li>A small lyrics cache so previously‑viewed songs work offline.</li>
+      <li>Quota counters that record how many identifications you have used on the free tier.</li>
+    </ul>
+
+    <h2>2. Microphone</h2>
+    <p>
+      If you choose Shazam as your identification source, the App opens a short
+      microphone session (typically a few seconds) to fingerprint the audio in the
+      cabin. The fingerprinting and matching are performed by Apple's ShazamKit
+      framework, on your device. Karavoke does <strong>not</strong> record audio to disk,
+      and does <strong>not</strong> transmit raw microphone audio off the device. You can
+      revoke microphone access at any time in iOS Settings → Karavoke.
+    </p>
+
+    <h2>3. Apple Music (MusicKit)</h2>
+    <p>
+      If you choose Apple Music as your source, the App requests permission to read your
+      current “Now Playing” item via Apple's MusicKit. This permission is granted by you
+      directly to Apple; Karavoke only receives the song metadata necessary to fetch
+      lyrics (such as title, artist, and ISRC). We do not request access to your
+      library, playlists, or listening history.
+    </p>
+
+    <h2>4. Spotify SDK</h2>
+    <p>
+      If you choose Spotify as your source, the App connects to the official Spotify
+      mobile SDK on your device to read the currently‑playing track. Your Spotify
+      authentication is handled by Spotify; Karavoke receives only the track metadata
+      needed to look up lyrics. Spotify's own
+      <a href="https://www.spotify.com/legal/privacy-policy/" target="_blank" rel="noopener">privacy policy</a>
+      governs that connection.
+    </p>
+
+    <h2>5. Lyric lookups</h2>
+    <p>
+      To display synced lyrics, your device sends the song's title, artist, duration,
+      and (when available) ISRC to LRCLib, a free community lyrics service, over HTTPS.
+      The request contains no personal identifier from you and is not associated with
+      your Apple ID. See LRCLib's site for their own terms.
+    </p>
+
+    <h2>6. In‑app purchases</h2>
+    <p>
+      Karavoke offers optional in‑app purchases that unlock additional features and
+      remove identification limits. Purchases are handled by Apple's StoreKit and
+      processed through RevenueCat for receipt validation. RevenueCat receives a
+      pseudonymous device identifier and the receipt; it does not receive your Apple ID,
+      name, email, or payment details. See
+      <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat's privacy policy</a>
+      for details.
+    </p>
+
+    <h2>7. Analytics and crash reporting</h2>
+    <p>
+      Karavoke does not currently integrate third‑party analytics SDKs or advertising
+      SDKs. Should this change in a future version, this policy will be updated and the
+      relevant disclosures will be added to the App Store privacy label.
+    </p>
+
+    <h2>8. Children</h2>
+    <p>
+      Karavoke is not directed at children under 13 and does not knowingly collect
+      personal information from children. Family Mode is a feature designed to filter
+      explicit lyric content; it is not a substitute for adult supervision.
+    </p>
+
+    <h2>9. Your rights</h2>
+    <p>
+      Because Karavoke does not maintain user accounts or store personal data on a
+      server we control, most data‑subject requests can be fulfilled by you directly on
+      your device:
+    </p>
+    <ul>
+      <li><strong>Access / portability:</strong> the song history is visible in the App.</li>
+      <li><strong>Erasure:</strong> deleting the App removes all locally stored data.</li>
+      <li><strong>Restriction:</strong> revoke microphone, Apple Music, or Spotify access in iOS Settings.</li>
+    </ul>
+    <p>
+      If you have any other request related to your privacy rights (including under the
+      GDPR, UK GDPR, or the CCPA/CPRA), please email
+      <a href="mailto:hanifsgy@gmail.com">hanifsgy@gmail.com</a>.
+    </p>
+
+    <h2>10. International users</h2>
+    <p>
+      Karavoke is operated from the developer's country of residence. By using the App
+      from outside that country, you understand that the limited data processing
+      described above may occur on Apple's, Spotify's, or RevenueCat's infrastructure,
+      which may be located in different jurisdictions.
+    </p>
+
+    <h2>11. Changes to this policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. The “Last updated” date at
+      the top of this page reflects the most recent revision. Material changes will be
+      announced inside the App or on this site.
+    </p>
+
+    <h2>12. Contact</h2>
+    <p>
+      Questions, requests, or privacy concerns? Email
+      <a href="mailto:hanifsgy@gmail.com">hanifsgy@gmail.com</a>.
+    </p>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <div>
+        <div class="brand small">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">Karavoke</span>
+        </div>
+        <p class="muted">© <span id="year">2026</span> Karavoke. All rights reserved.</p>
+      </div>
+      <nav class="footer-links">
+        <a href="./terms.html">Terms of Use</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="mailto:hanifsgy@gmail.com">Contact</a>
+        <a href="https://github.com/hanifsgy/karavoke-pages" target="_blank" rel="noopener">Repository</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

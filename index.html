@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Karavoke — Dynamic Lyrics for CarPlay</title>
+  <meta name="description" content="Live, time-synced song lyrics on your CarPlay dashboard, Dynamic Island, and lock screen. Apple Music, Spotify, or anything playing in the cabin." />
+  <meta name="theme-color" content="#0b0f1a" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff6a3d'/%3E%3Cpath d='M32 14a8 8 0 0 0-8 8v10a8 8 0 0 0 16 0V22a8 8 0 0 0-8-8Zm-14 18a14 14 0 0 0 28 0M32 46v6M22 52h20' stroke='white' stroke-width='3.5' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <meta property="og:title" content="Karavoke — Dynamic Lyrics for CarPlay" />
+  <meta property="og:description" content="Live, time-synced lyrics on the dashboard. Sing along to whatever's playing." />
+  <meta property="og:type" content="website" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="./index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">Karavoke</span>
+    </a>
+    <nav class="nav-links">
+      <a href="./index.html" class="active">Home</a>
+      <a href="./terms.html">Terms</a>
+      <a href="./privacy.html">Privacy</a>
+      <a href="https://github.com/hanifsgy/karavoke-pages" class="ghost" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Friday‑afternoon, road‑trip, warm.</p>
+        <h1>Dynamic lyrics, right on your dashboard.</h1>
+        <p class="lede">
+          Karavoke puts live, time‑synced song lyrics on your CarPlay dashboard,
+          your Dynamic Island, and your lock screen. Tap once — sing the rest of the way home.
+        </p>
+        <div class="cta-row">
+          <a class="cta" href="#features">See what it does</a>
+          <a class="cta ghost" href="mailto:hanifsgy@gmail.com">Get in touch</a>
+        </div>
+        <p class="tag">iPhone · iOS 26+ · CarPlay via Live Activities</p>
+      </div>
+
+      <div class="hero-card" aria-hidden="true">
+        <div class="dashboard">
+          <div class="dash-row">
+            <div class="dash-vinyl"></div>
+            <div class="dash-meta">
+              <div class="dash-title">Sweet Caroline</div>
+              <div class="dash-artist">Neil Diamond</div>
+            </div>
+          </div>
+          <div class="lyric-stack">
+            <div class="lyric past">Where it began, I can't begin to knowin'</div>
+            <div class="lyric now"><span class="wipe">But then I know it's growin' strong</span></div>
+            <div class="lyric next">Was in the spring, and spring became the summer</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <h2>What's inside</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>CarPlay‑first lyrics</h3>
+          <p>Your widget lights up on the dashboard with the current line, the line before, and the line ahead — sized for a glance, never for a stare.</p>
+        </article>
+        <article class="card">
+          <h3>Universal source</h3>
+          <p>Apple Music, Spotify, or whatever the passenger is playing on a Bluetooth speaker. ShazamKit catches it; LRCLib supplies the lyrics.</p>
+        </article>
+        <article class="card">
+          <h3>Dynamic Island sing‑along</h3>
+          <p>Live Activities mirror the line to the lock screen and the Dynamic Island, so the phone is helpful even when the car isn't showing it.</p>
+        </article>
+        <article class="card">
+          <h3>Word‑level wipe</h3>
+          <p>Inside the app, a karaoke wipe runs across each word at 60Hz. Belt it out, hit every syllable, never lose your place.</p>
+        </article>
+        <article class="card">
+          <h3>Built for road trips</h3>
+          <p>One‑tap source switching. Quiet animation. Big, legible type. Family Mode for clean lyrics when the kids are in the back.</p>
+        </article>
+        <article class="card">
+          <h3>Designed in SwiftUI</h3>
+          <p>Native iOS 26. WidgetKit + ActivityKit + MusicKit + ShazamKit. No web views, no battery surprises.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="how">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><span>1</span><p>Pick a source — Apple Music, Spotify, or Shazam‑the‑room — during the 30‑second onboarding.</p></li>
+        <li><span>2</span><p>Tap the widget on CarPlay or your home screen. Karavoke identifies the song in about three seconds.</p></li>
+        <li><span>3</span><p>Lyrics ride the Live Activity onto the dash, the lock screen, and the Dynamic Island, all in step with the music.</p></li>
+        <li><span>4</span><p>Open the app for the full sing‑along view with per‑word karaoke wipe.</p></li>
+      </ol>
+    </section>
+
+    <section class="pitch">
+      <blockquote>
+        <p>“Turn every drive into a sing‑along.”</p>
+      </blockquote>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <div>
+        <div class="brand small">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">Karavoke</span>
+        </div>
+        <p class="muted">© <span id="year">2026</span> Karavoke. All rights reserved.</p>
+      </div>
+      <nav class="footer-links">
+        <a href="./terms.html">Terms of Use</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="mailto:hanifsgy@gmail.com">Contact</a>
+        <a href="https://github.com/hanifsgy/karavoke-pages" target="_blank" rel="noopener">Repository</a>
+      </nav>
+    </div>
+    <p class="muted small">Apple, Apple Music, CarPlay, Dynamic Island, ShazamKit are trademarks of Apple Inc., used here for compatibility reference only. Spotify is a trademark of Spotify AB.</p>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
